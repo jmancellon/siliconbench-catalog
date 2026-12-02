@@ -116,6 +116,57 @@
       "family": "Qwen",
       "paramsB": 30.5,
       "activeParamsB": 3.3
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-MLX-4bit",
+      "name": "Ornith 1.5 9B (4 bits)",
+      "family": "Ornith",
+      "paramsB": 9
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-MLX-6bit",
+      "name": "Ornith 1.5 9B (6 bits)",
+      "family": "Ornith",
+      "paramsB": 9
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-MLX-8bit",
+      "name": "Ornith 1.5 9B (8 bits)",
+      "family": "Ornith",
+      "paramsB": 9
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit",
+      "name": "Ornith 1.5 35B-A3B (4 bits)",
+      "family": "Ornith",
+      "paramsB": 35,
+      "activeParamsB": 3
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-6bit",
+      "name": "Ornith 1.5 35B-A3B (6 bits)",
+      "family": "Ornith",
+      "paramsB": 35,
+      "activeParamsB": 3
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-8bit",
+      "name": "Ornith 1.5 35B-A3B (8 bits)",
+      "family": "Ornith",
+      "paramsB": 35,
+      "activeParamsB": 3
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-122B-MLX-4bit",
+      "name": "Ornith 1.5 122B (4 bits)",
+      "family": "Ornith",
+      "paramsB": 122
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-122B-MLX-8bit",
+      "name": "Ornith 1.5 122B (8 bits)",
+      "family": "Ornith",
+      "paramsB": 122
     }
   ]
 }
