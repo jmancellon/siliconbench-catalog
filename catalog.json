@@ -3,170 +3,1338 @@
   "updatedAt": "2026-12-02",
   "models": [
     {
-      "id": "mlx-community/gemma-3-1b-it-qat-4bit",
-      "name": "Gemma 3 1B",
-      "family": "Gemma",
-      "paramsB": 1.0
-    },
-    {
-      "id": "mlx-community/Llama-3.2-1B-Instruct-4bit",
-      "name": "Llama 3.2 1B",
-      "family": "Llama",
-      "paramsB": 1.24
+      "id": "mlx-community/Qwen3-0.6B-4bit",
+      "name": "Qwen3 0.6B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 0.6,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
     },
     {
       "id": "mlx-community/Qwen3-1.7B-4bit",
       "name": "Qwen3 1.7B",
       "family": "Qwen",
-      "paramsB": 1.7
-    },
-    {
-      "id": "mlx-community/Qwen3.5-2B-4bit",
-      "name": "Qwen3.5 2B",
-      "family": "Qwen",
-      "paramsB": 2.0
-    },
-    {
-      "id": "mlx-community/Llama-3.2-3B-Instruct-4bit",
-      "name": "Llama 3.2 3B",
-      "family": "Llama",
-      "paramsB": 3.2
-    },
-    {
-      "id": "mlx-community/SmolLM3-3B-4bit",
-      "name": "SmolLM3 3B",
-      "family": "SmolLM",
-      "paramsB": 3.1
-    },
-    {
-      "id": "mlx-community/Phi-3.5-mini-instruct-4bit",
-      "name": "Phi 3.5 mini",
-      "family": "Phi",
-      "paramsB": 3.8
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 1.7,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
     },
     {
       "id": "mlx-community/Qwen3-4B-4bit",
       "name": "Qwen3 4B",
       "family": "Qwen",
-      "paramsB": 4.0
-    },
-    {
-      "id": "mlx-community/gemma-4-e4b-it-4bit",
-      "name": "Gemma 4 E4B",
-      "family": "Gemma"
-    },
-    {
-      "id": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
-      "name": "Mistral 7B v0.3",
-      "family": "Mistral",
-      "paramsB": 7.2
-    },
-    {
-      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
-      "name": "Llama 3.1 8B",
-      "family": "Llama",
-      "paramsB": 8.0
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
     },
     {
       "id": "mlx-community/Qwen3-8B-4bit",
       "name": "Qwen3 8B",
       "family": "Qwen",
-      "paramsB": 8.2
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 8.2,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
     },
     {
-      "id": "mlx-community/gemma-2-9b-it-4bit",
-      "name": "Gemma 2 9B",
-      "family": "Gemma",
-      "paramsB": 9.2
-    },
-    {
-      "id": "mlx-community/GLM-4-9B-0414-4bit",
-      "name": "GLM-4 9B",
-      "family": "GLM",
-      "paramsB": 9.4
-    },
-    {
-      "id": "mlx-community/Mistral-Nemo-Instruct-2407-4bit",
-      "name": "Mistral NeMo 12B",
-      "family": "Mistral",
-      "paramsB": 12.2
-    },
-    {
-      "id": "mlx-community/gpt-oss-20b-MXFP4-Q8",
-      "name": "gpt-oss 20B",
-      "family": "gpt-oss",
-      "paramsB": 21,
-      "activeParamsB": 3.6
-    },
-    {
-      "id": "mlx-community/Qwen3.6-27B-4bit",
-      "name": "Qwen3.6 27B",
+      "id": "mlx-community/Qwen3-14B-4bit",
+      "name": "Qwen3 14B",
       "family": "Qwen",
-      "paramsB": 27
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 14.8,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
     },
     {
-      "id": "mlx-community/Qwen3.8-27B-4bit",
-      "name": "Qwen3.8 27B",
+      "id": "mlx-community/Qwen3-0.6B-8bit",
+      "name": "Qwen3 0.6B (8 bits)",
       "family": "Qwen",
-      "paramsB": 27
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 0.6,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-1.7B-8bit",
+      "name": "Qwen3 1.7B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 1.7,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-4B-8bit",
+      "name": "Qwen3 4B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-8B-8bit",
+      "name": "Qwen3 8B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 8.2,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-14B-8bit",
+      "name": "Qwen3 14B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 14.8,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-32B-8bit",
+      "name": "Qwen3 32B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 32.8,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "name": "Qwen3 4B Instruct 2507",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-4B-Instruct-2507-8bit",
+      "name": "Qwen3 4B Instruct 2507 (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
     },
     {
       "id": "mlx-community/Qwen3-30B-A3B-4bit",
       "name": "Qwen3 30B-A3B",
       "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
       "paramsB": 30.5,
-      "activeParamsB": 3.3
+      "activeParamsB": 3.3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-30B-A3B-8bit",
+      "name": "Qwen3 30B-A3B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 30.5,
+      "activeParamsB": 3.3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-30B-A3B-Instruct-2507-4bit",
+      "name": "Qwen3 30B-A3B Instruct 2507",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 30.5,
+      "activeParamsB": 3.3,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit",
+      "name": "Qwen3 Coder 30B-A3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 30.5,
+      "activeParamsB": 3.3,
+      "capabilities": [
+        "code",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-Coder-30B-A3B-Instruct-8bit",
+      "name": "Qwen3 Coder 30B-A3B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 30.5,
+      "activeParamsB": 3.3,
+      "capabilities": [
+        "code",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-Next-80B-A3B-Instruct-4bit",
+      "name": "Qwen3 Next 80B-A3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 80,
+      "activeParamsB": 3,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-235B-A22B-Instruct-2507-4bit",
+      "name": "Qwen3 235B-A22B Instruct 2507",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 235,
+      "activeParamsB": 22,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-Coder-Next-4bit",
+      "name": "Qwen3 Coder Next",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "capabilities": [
+        "code",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-0.8B-4bit",
+      "name": "Qwen3.5 0.8B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 0.8,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-2B-4bit",
+      "name": "Qwen3.5 2B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 2.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-4B-4bit",
+      "name": "Qwen3.5 4B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-9B-4bit",
+      "name": "Qwen3.5 9B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 9.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-0.8B-8bit",
+      "name": "Qwen3.5 0.8B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 0.8,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-4B-8bit",
+      "name": "Qwen3.5 4B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 4.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-9B-8bit",
+      "name": "Qwen3.5 9B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 9.0,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-35B-A3B-4bit",
+      "name": "Qwen3.5 35B-A3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 35,
+      "activeParamsB": 3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-35B-A3B-8bit",
+      "name": "Qwen3.5 35B-A3B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 35,
+      "activeParamsB": 3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-122B-A10B-4bit",
+      "name": "Qwen3.5 122B-A10B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 122,
+      "activeParamsB": 10,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.6-27B-4bit",
+      "name": "Qwen3.6 27B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 27,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.6-27B-8bit",
+      "name": "Qwen3.6 27B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 27,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.6-35B-A3B-4bit",
+      "name": "Qwen3.6 35B-A3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 35,
+      "activeParamsB": 3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.6-35B-A3B-8bit",
+      "name": "Qwen3.6 35B-A3B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 35,
+      "activeParamsB": 3,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.8-27B-4bit",
+      "name": "Qwen3.8 27B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 27,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.8-27B-8bit",
+      "name": "Qwen3.8 27B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 27,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "name": "Qwen2.5 0.5B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 0.5,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "name": "Qwen2.5 1.5B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 1.5,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+      "name": "Qwen2.5 3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 3.1,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "name": "Qwen2.5 7B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 7.6,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-14B-Instruct-4bit",
+      "name": "Qwen2.5 14B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 14.7,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-32B-Instruct-4bit",
+      "name": "Qwen2.5 32B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 32.8,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-72B-Instruct-4bit",
+      "name": "Qwen2.5 72B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 72.7,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 1.5B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 1.5,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 3B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 3.1,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 7B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 7.6,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-14B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 14B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 14.7,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-32B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 32B",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 32.8,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-32B-Instruct-8bit",
+      "name": "Qwen2.5 Coder 32B (8 bits)",
+      "family": "Qwen",
+      "publisher": "Alibaba (Qwen)",
+      "paramsB": 32.8,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-270m-it-4bit",
+      "name": "Gemma 3 270M",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 0.27,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-1b-it-qat-4bit",
+      "name": "Gemma 3 1B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 1.0,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-4b-it-qat-4bit",
+      "name": "Gemma 3 4B (QAT)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 4.3,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-12b-it-qat-4bit",
+      "name": "Gemma 3 12B (QAT)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 12.2,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-27b-it-qat-4bit",
+      "name": "Gemma 3 27B (QAT)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 27.4,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3-4b-it-8bit",
+      "name": "Gemma 3 4B (8 bits)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 4.3,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3n-E2B-it-lm-4bit",
+      "name": "Gemma 3n E2B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-3n-E4B-it-lm-4bit",
+      "name": "Gemma 3n E4B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-e2b-it-4bit",
+      "name": "Gemma 4 E2B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-e4b-it-4bit",
+      "name": "Gemma 4 E4B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-e4b-it-8bit",
+      "name": "Gemma 4 E4B (8 bits)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-12B-it-4bit",
+      "name": "Gemma 4 12B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 12,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-12B-it-qat-4bit",
+      "name": "Gemma 4 12B (QAT)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 12,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-12B-it-8bit",
+      "name": "Gemma 4 12B (8 bits)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 12,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-26b-a4b-it-4bit",
+      "name": "Gemma 4 26B-A4B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 26,
+      "activeParamsB": 4,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-26b-a4b-it-8bit",
+      "name": "Gemma 4 26B-A4B (8 bits)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 26,
+      "activeParamsB": 4,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-31b-it-4bit",
+      "name": "Gemma 4 31B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 31,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-4-31b-it-8bit",
+      "name": "Gemma 4 31B (8 bits)",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 31,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/gemma-2-2b-it-4bit",
+      "name": "Gemma 2 2B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 2.6
+    },
+    {
+      "id": "mlx-community/gemma-2-9b-it-4bit",
+      "name": "Gemma 2 9B",
+      "family": "Gemma",
+      "publisher": "Google",
+      "paramsB": 9.2
+    },
+    {
+      "id": "mlx-community/Llama-3.2-1B-Instruct-4bit",
+      "name": "Llama 3.2 1B",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 1.24,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.2-1B-Instruct-8bit",
+      "name": "Llama 3.2 1B (8 bits)",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 1.24,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+      "name": "Llama 3.2 3B",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 3.2,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.2-3B-Instruct-8bit",
+      "name": "Llama 3.2 3B (8 bits)",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 3.2,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+      "name": "Llama 3.1 8B",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 8.0,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Meta-Llama-3.1-8B-Instruct-8bit",
+      "name": "Llama 3.1 8B (8 bits)",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 8.0,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.3-70B-Instruct-4bit",
+      "name": "Llama 3.3 70B",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 70.6,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.3-70B-Instruct-8bit",
+      "name": "Llama 3.3 70B (8 bits)",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 70.6,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-4-Scout-17B-16E-Instruct-4bit",
+      "name": "Llama 4 Scout 17B-16E",
+      "family": "Llama",
+      "publisher": "Meta",
+      "paramsB": 109,
+      "activeParamsB": 17,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+      "name": "Mistral 7B v0.3",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 7.2,
+      "capabilities": [
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Mistral-Nemo-Instruct-2407-4bit",
+      "name": "Mistral NeMo 12B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 12.2,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Ministral-3-3B-Instruct-2512-4bit",
+      "name": "Ministral 3 3B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 3,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Ministral-3-8B-Instruct-2512-4bit",
+      "name": "Ministral 3 8B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 8,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Ministral-3-14B-Instruct-2512-4bit",
+      "name": "Ministral 3 14B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 14,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Ministral-3-14B-Reasoning-2512-8bit",
+      "name": "Ministral 3 14B Reasoning (8 bits)",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 14,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Mistral-Small-3.2-24B-Instruct-2506-4bit",
+      "name": "Mistral Small 3.2 24B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 24,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Mistral-Small-3.2-24B-Instruct-2506-8bit",
+      "name": "Mistral Small 3.2 24B (8 bits)",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 24,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Devstral-Small-2-24B-Instruct-2512-4bit",
+      "name": "Devstral Small 2 24B",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 24,
+      "capabilities": [
+        "code",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Devstral-Small-2-24B-Instruct-2512-8bit",
+      "name": "Devstral Small 2 24B (8 bits)",
+      "family": "Mistral",
+      "publisher": "Mistral AI",
+      "paramsB": 24,
+      "capabilities": [
+        "code",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-3.5-mini-instruct-4bit",
+      "name": "Phi 3.5 mini",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 3.8,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-3.5-MoE-instruct-4bit",
+      "name": "Phi 3.5 MoE",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 42,
+      "activeParamsB": 6.6,
+      "capabilities": [
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-4-mini-instruct-4bit",
+      "name": "Phi 4 mini",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 3.8,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-4-mini-instruct-8bit",
+      "name": "Phi 4 mini (8 bits)",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 3.8,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-4-mini-reasoning-4bit",
+      "name": "Phi 4 mini reasoning",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 3.8,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/phi-4-4bit",
+      "name": "Phi 4 14B",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 14.7,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/phi-4-8bit",
+      "name": "Phi 4 14B (8 bits)",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 14.7,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/Phi-4-reasoning-plus-4bit",
+      "name": "Phi 4 reasoning plus",
+      "family": "Phi",
+      "publisher": "Microsoft",
+      "paramsB": 14.7,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/gpt-oss-20b-MXFP4-Q8",
+      "name": "gpt-oss 20B",
+      "family": "gpt-oss",
+      "publisher": "OpenAI",
+      "paramsB": 21,
+      "activeParamsB": 3.6,
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/gpt-oss-120b-MXFP4-Q8",
+      "name": "gpt-oss 120B",
+      "family": "gpt-oss",
+      "publisher": "OpenAI",
+      "paramsB": 117,
+      "activeParamsB": 5.1,
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Qwen-1.5B-8bit",
+      "name": "DeepSeek R1 Distill Qwen 1.5B (8 bits)",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 1.8,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Qwen-7B-4bit",
+      "name": "DeepSeek R1 Distill Qwen 7B",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 7.6,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Qwen-14B-8bit",
+      "name": "DeepSeek R1 Distill Qwen 14B (8 bits)",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 14.8,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Qwen-32B-4bit",
+      "name": "DeepSeek R1 Distill Qwen 32B",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 32.8,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Llama-70B-8bit",
+      "name": "DeepSeek R1 Distill Llama 70B (8 bits)",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 70.6,
+      "capabilities": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "mlx-community/DeepSeek-Coder-V2-Lite-Instruct-4bit",
+      "name": "DeepSeek Coder V2 Lite",
+      "family": "DeepSeek",
+      "publisher": "DeepSeek",
+      "paramsB": 16,
+      "activeParamsB": 2.4,
+      "capabilities": [
+        "code"
+      ]
+    },
+    {
+      "id": "mlx-community/GLM-4-9B-0414-4bit",
+      "name": "GLM-4 9B",
+      "family": "GLM",
+      "publisher": "Zhipu AI (Z.ai)",
+      "paramsB": 9.4,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/GLM-4.7-Flash-8bit",
+      "name": "GLM-4.7 Flash (8 bits)",
+      "family": "GLM",
+      "publisher": "Zhipu AI (Z.ai)",
+      "capabilities": [
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/SmolLM3-3B-4bit",
+      "name": "SmolLM3 3B",
+      "family": "SmolLM",
+      "publisher": "Hugging Face",
+      "paramsB": 3.1,
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "multilingual"
+      ]
+    },
+    {
+      "id": "mlx-community/LFM2.5-1.2B-Instruct-4bit",
+      "name": "LFM2.5 1.2B",
+      "family": "LFM",
+      "publisher": "Liquid AI",
+      "paramsB": 1.2,
+      "capabilities": [
+        "tools"
+      ]
+    },
+    {
+      "id": "mlx-community/OLMo-2-1124-7B-Instruct-4bit",
+      "name": "OLMo 2 7B",
+      "family": "OLMo",
+      "publisher": "Allen Institute for AI",
+      "paramsB": 7.3
+    },
+    {
+      "id": "mlx-community/Olmo-3-7B-Instruct-4bit",
+      "name": "OLMo 3 7B",
+      "family": "OLMo",
+      "publisher": "Allen Institute for AI",
+      "paramsB": 7.3
+    },
+    {
+      "id": "mlx-community/OLMo-2-0325-32B-Instruct-4bit",
+      "name": "OLMo 2 32B",
+      "family": "OLMo",
+      "publisher": "Allen Institute for AI",
+      "paramsB": 32
+    },
+    {
+      "id": "mlx-community/OLMoE-1B-7B-0125-Instruct-4bit",
+      "name": "OLMoE 1B-7B",
+      "family": "OLMo",
+      "publisher": "Allen Institute for AI",
+      "paramsB": 6.9,
+      "activeParamsB": 1.3
+    },
+    {
+      "id": "mlx-community/granite-4.0-h-350m-8bit",
+      "name": "Granite 4.0 H 350M (8 bits)",
+      "family": "Granite",
+      "publisher": "IBM",
+      "paramsB": 0.35,
+      "capabilities": [
+        "tools",
+        "multilingual"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-9B-MLX-4bit",
       "name": "Ornith 1.5 9B (4 bits)",
       "family": "Ornith",
-      "paramsB": 9
+      "publisher": "DeepReinforce (Ornith)",
+      "paramsB": 9,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-9B-MLX-6bit",
       "name": "Ornith 1.5 9B (6 bits)",
       "family": "Ornith",
-      "paramsB": 9
+      "publisher": "DeepReinforce (Ornith)",
+      "paramsB": 9,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-9B-MLX-8bit",
       "name": "Ornith 1.5 9B (8 bits)",
       "family": "Ornith",
-      "paramsB": 9
+      "publisher": "DeepReinforce (Ornith)",
+      "paramsB": 9,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit",
       "name": "Ornith 1.5 35B-A3B (4 bits)",
       "family": "Ornith",
+      "publisher": "DeepReinforce (Ornith)",
       "paramsB": 35,
-      "activeParamsB": 3
+      "activeParamsB": 3,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-6bit",
       "name": "Ornith 1.5 35B-A3B (6 bits)",
       "family": "Ornith",
+      "publisher": "DeepReinforce (Ornith)",
       "paramsB": 35,
-      "activeParamsB": 3
+      "activeParamsB": 3,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-35B-A3B-MLX-8bit",
       "name": "Ornith 1.5 35B-A3B (8 bits)",
       "family": "Ornith",
+      "publisher": "DeepReinforce (Ornith)",
       "paramsB": 35,
-      "activeParamsB": 3
+      "activeParamsB": 3,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-122B-MLX-4bit",
       "name": "Ornith 1.5 122B (4 bits)",
       "family": "Ornith",
-      "paramsB": 122
+      "publisher": "DeepReinforce (Ornith)",
+      "paramsB": 122,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     },
     {
       "id": "ornith-ai/Ornith-1.5-122B-MLX-8bit",
       "name": "Ornith 1.5 122B (8 bits)",
       "family": "Ornith",
-      "paramsB": 122
+      "publisher": "DeepReinforce (Ornith)",
+      "paramsB": 122,
+      "capabilities": [
+        "code",
+        "reasoning",
+        "tools"
+      ]
     }
   ]
 }
